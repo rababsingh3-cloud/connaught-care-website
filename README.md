@@ -16,7 +16,7 @@ Website for Connaught Care, a car studio in Karampura, New Delhi, offering paint
 
 ## Built with
 
-HTML, CSS and plain JavaScript, with no framework or build step. Fonts come from Google Fonts. The site is hosted on Cloudflare Pages (free plan). Claude, an AI assistant, was used for design mock-ups and code.
+HTML, CSS and plain JavaScript, with no framework or build step. Fonts come from Google Fonts. The site is hosted on Cloudflare Pages (free plan).
 
 ## Run it locally
 
